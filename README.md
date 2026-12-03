@@ -200,3 +200,19 @@ If Kensaku saves you time, a star helps other people find it.
 ## Star history
 
 [![Star History Chart](https://api.star-history.com/svg?repos=yjid/kensaku&type=Date)](https://star-history.com/#yjid/kensaku&Date)
+
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+kensaku is licensed under the **MIT License**. See [LICENSE](LICENSE) for the full text.
+
+### What this means
+- ✅ Commercial use — build it into your product
+- ✅ Modification — change the source code
+- ✅ Distribution — share with others
+- ✅ Private use — no need to publish
+- ❌ Liability — software is provided "as is"
+
+Attribution appreciated but not required.
